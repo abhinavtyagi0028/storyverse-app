@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "StoryVerse",
+    "slug": "storyverse-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "icon": "./assets/icon.png",
+    "ios": { "supportsTablet": true },
+    "android": { "package": "com.storyverse.mobile" },
+    "splash": {
+      "backgroundColor": "#09090F",
+      "image": "./assets/icon.png",
+      "resizeMode": "contain"
+    }
+  }
+}
